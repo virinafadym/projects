@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Home - study planner</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+    <div class="brand">
+        <h1>Study Planner</h1>
+    </div>
+    <nav class="main-nav">
+        <a href="welcome.html">Welcome</a>
+        <a href="subject.html">Subjects</a>
+        <a href="planner.html">Study Plan</a>
+    </nav>
+</header>
+
+<main class="container">
+    <section class="home-card">
+        <h2 id="welcomeText"></h2>
+        <p id="quoteText" class="quote large-text"></p>
+        <button id="goToSubjectsBtn" class="btn">to Subjects</button>
+    </section>
+</main>
+
+<script>
+let username = localStorage.getItem("plannerUser");
+
+
+if (!username) {
+    window.location.href = "welcome.html";
+}
+
+document.getElementById("welcomeText").innerText = "HELLO, " + username + " 🖐️";
+
+const quotes = [
+    "Start today. Small steps lead to big results.",
+    "Success is built one study session at a time.",
+    "Focus on your priorities. Your success starts here.",
+    "You can do this. Stay consistent and trust the process.",
+    "Your future self will thank you for the effort you put in today.",
+    "One hour of focus can change everything."
+];
+document.getElementById("quoteText").innerText = quotes[Math.floor(Math.random() * quotes.length)];
+
+
+document.getElementById("goToSubjectsBtn").addEventListener("click", function() {
+    window.location.href = "subject.html";
+});
+</script>
+
+<footer class="site-footer">
+    <p>© 2025 Study Planner</p>
+</footer>
+</body>
+</html>

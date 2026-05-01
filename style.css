@@ -1,0 +1,279 @@
+
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  color: white;
+  min-height: 100vh;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  padding-top: 40px;
+}
+
+.site-header {
+  display: flex;
+  width: 100%;
+  max-width: 900px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 30px;
+  margin-bottom: 35px;
+
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+
+  box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+  backdrop-filter: blur(6px);
+
+}
+
+.welcome-card, .home-card, .subject-card, .planner-card, .study-card {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 40px 35px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  max-width: 650px;
+  width: 90%;
+  text-align: center;
+  margin-bottom: 25px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  transition: all 0.3s ease;
+}
+
+.welcome-card:hover, .home-card:hover, .subject-card:hover, 
+.planner-card:hover, .study-card:hover {
+  transform: translateY(-5px);
+  background: rgba(255, 255, 255, 0.08);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.3);
+}
+
+
+.welcome-card h2, .home-card h2, .subject-card h2, 
+.planner-card h2, .study-card h2 {
+  font-size: 2.2rem;
+  margin-bottom: 25px;
+  color: #f72585;
+}
+
+
+.welcome-card p, .home-card p, .subject-card p {
+  font-size: 1.4rem;
+  margin-bottom: 20px;
+  color: #b8c1ec;
+  opacity: 0.9;
+}
+
+
+label {
+  display: block;
+  font-weight: 700;
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+  text-align: left;
+  color: #72efdd;
+}
+
+
+input, select, textarea {
+  width: 100%;
+  padding: 12px 15px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  border: 2px solid rgba(255, 255, 255, 0.1);
+  font-size: 1.2rem;
+  box-sizing: border-box;
+  background: rgba(255, 255, 255, 0.08);
+  color: white;
+  transition: all 0.3s ease;
+}
+
+
+select {
+  color: #e0e0e0 !important;
+  background: rgba(0, 0, 0, 0.25) !important;
+  border: 2px solid rgba(67, 97, 238, 0.4) !important;
+}
+
+select option {
+  background: rgba(26, 26, 46, 0.95) !important;
+  color: #e0e0e0 !important;
+  padding: 12px !important;
+}
+
+select:focus, input:focus, textarea:focus {
+  border-color: #4cc9f0 !important;
+  outline: none;
+}
+
+
+.btn {
+  background: linear-gradient(135deg, rgba(67, 97, 238, 0.3), rgba(63, 55, 201, 0.3));
+  color: white;
+  border: 2px solid rgba(67, 97, 238, 0.3);
+  padding: 14px 30px;
+  font-size: 1.3rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 15px;
+  font-weight: 600;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.btn:hover {
+  background: linear-gradient(135deg, rgba(67, 97, 238, 0.4), rgba(63, 55, 201, 0.4));
+  transform: translateY(-3px);
+  border-color: #4cc9f0;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+}
+
+
+#chosenList, #notesList {
+  list-style: disc;
+  padding-left: 20px;
+  margin-top: 20px;
+  font-size: 1.2rem;
+  text-align: left;
+}
+
+#chosenList li, #notesList li {
+  padding: 10px 12px;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 6px;
+  margin-bottom: 10px;
+  font-size: 1.2rem;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  color: #e0e0e0;
+}
+
+#plannerContainer div {
+  text-align: left;
+  background: rgba(255, 255, 255, 0.08);
+  padding: 22px;
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.2);
+  margin-bottom: 22px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: #e0e0e0;
+}
+
+.large-text {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #72efdd;
+  margin-bottom: 25px;
+}
+
+.site-footer {
+  width: 100%;
+  text-align: center;
+  padding: 5px 0;
+  font-size: 0.7rem;
+  color: rgba(184, 193, 236, 0.3);
+  margin-top: 20px;
+  opacity: 0.5;
+}
+
+.about-page body {
+  background: white !important;
+  color: #333 !important;
+}
+
+.about-card {
+  background: white !important;
+  color: #333 !important;
+  border: 1px solid #ddd !important;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08) !important;
+}
+
+.about-card h2 {
+  color: #802828 !important;
+}
+
+.about-card p {
+  color: #555 !important;
+}
+
+
+.site-header h1 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #f72585;
+  margin: 0;
+}
+
+
+
+.main-nav {
+  display: flex;
+  gap: 22px;
+}
+
+.main-nav a {
+  text-decoration: none;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #b8c1ec;
+  padding: 6px 10px;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+.main-nav a:hover {
+  color: #72efdd;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+
+@media(max-width: 768px){
+  .welcome-card, .home-card, .subject-card, .planner-card, .study-card {
+    width: 95%;
+    padding: 30px 20px;
+  }
+
+  .site-header {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+
+  .main-nav {
+    gap: 15px;
+  }
+
+  .site-footer {
+    font-size: 0.8rem;
+    padding: 12px 0;}
+
+  .timer-btn {
+    margin-right: 15px;
+    padding: 6px 12px;
+    background: linear-gradient(135deg, rgba(67, 97, 238, 0.3), rgba(63, 55, 201, 0.3));
+    color: white;
+    border: 2px solid rgba(67, 97, 238, 0.3);
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.timer-btn:hover {
+    background: linear-gradient(135deg, rgba(67, 97, 238, 0.4), rgba(63, 55, 201, 0.4));
+    border-color: #4cc9f0;
+    transform: translateY(-2px);
+}
+  
+}

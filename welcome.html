@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Study Planner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <h1>Study Planner</h1>
+    </div>
+    <nav class="main-nav">
+      <a href="#" class="nav-link" data-target="home.html">Home</a>
+      <a href="#" class="nav-link" data-target="subject.html">Subjects</a>
+      <a href="#" class="nav-link" data-target="planner.html">Study Plan</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="welcome-card">
+      <h2>Welcome! Let's set up your study profile</h2>
+      <p>Enter your personal details:</p>
+
+      <form id="welcomeForm">
+        <label for="username">Your Name</label>
+        <input type="text" id="username" name="username" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" required>
+
+        <div class="form-actions">
+          <button id="ContinueBtn" type="button" class="btn">Continue</button>
+        </div>
+
+        <p id="formMsg" class="form-msg"></p>
+      </form>
+
+      <script>
+        document.getElementById("ContinueBtn").addEventListener("click", function () { 
+          let username = document.getElementById("username").value.trim();
+          let email = document.getElementById("email").value.trim();
+          let password = document.getElementById("password").value.trim();
+
+          let emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+          if (username === "" || email === "" || password === "") {
+            document.getElementById("formMsg").innerText = "Please fill all fields.";
+            return;
+          }
+
+          if (!emailPattern.test(email)) {
+            document.getElementById("formMsg").innerText = "Please enter a valid email address.";
+            return;
+          }
+
+          if (password.length > 24) {
+            document.getElementById("formMsg").innerText =
+              "Password must not exceed 24 characters.";
+            return;
+          }
+
+          localStorage.setItem("plannerUser", username);
+          window.location.href = "home.html"; 
+        });
+      </script>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2025 Study Planner</p>
+  </footer>
+</body>
+</html>
+

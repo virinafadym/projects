@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Study Planner</title>
+<link rel="stylesheet" href="style.css">
+<style>
+
+.about-page {
+  width: 100%;
+  height: 100vh;
+  background-image: url('image.jpg'); 
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  flex-direction: column;
+  justify-content: left;
+  align-items: left;
+  text-align: left;
+  color: white;
+  padding: 20px;
+  box-sizing: border-box;
+  position: relative;
+}
+
+.about-page::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background-color: rgba(0,0,0,0.5); 
+  z-index: 0;
+}
+
+.about-content {
+  position: relative;
+  z-index: 1;
+  max-width: 600px;
+}
+
+.about-content h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+  color: #fff;
+  font-weight: bold;
+}
+
+.about-content p {
+  font-size: 1.4rem;
+  margin-bottom: 25px;
+  line-height: 1.6;
+  color: #fff;
+}
+
+
+.about-content a.btn {
+  background: none;
+  color: white;
+  border: none;
+  padding: 0;
+  font-size: 1.3rem;
+  cursor: pointer;
+  text-decoration: underline; 
+}
+
+.about-content a.btn:hover {
+  color: #ffdddd;
+  text-decoration: none;
+}
+
+.site-footer {
+  width: 100%;
+  position: sticky;
+  bottom: 0;
+  left: 0;
+  text-align: center;
+  padding: 5px 0;
+  font-size: 0.7rem;
+  background: rgba(0, 0, 0, 0.2);
+  color: rgba(184, 193, 236, 0.3);
+  box-shadow: 0 -2px 5px rgba(0,0,0,0.1);
+  opacity: 0.5;
+}
+
+/* --- Responsive --- */
+@media(max-width: 768px){
+  .about-content h1 {
+    font-size: 2.2rem;
+  }
+  .about-content p {
+    font-size: 1.2rem;
+  }
+  .about-content a.btn {
+    font-size: 1.2rem;
+  }
+}
+</style>
+</head>
+<body>
+
+<div class="about-page">
+  <div class="about-content">
+    <h1>About Study Planner</h1>
+    <p>
+      Study Planner is a web application for Computer Science students.<br>
+      It helps you organize your study schedule and track your progress.<br>
+      Easily add subjects, plan hours, and take notes for a productive study.
+    </p>
+    <a href="welcome.html" class="btn">Continue to Project</a>
+  </div>
+</div>
+
+<footer class="site-footer">
+  © 2025 Study Planner
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Subjects</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="welcome-card">
+<h2>Select Your Department</h2>
+
+<label>Department:</label>
+<select id="dept">
+<option value="">-- Select --</option>
+<option value="se">Software Engineering</option>
+<option value="ai">Artificial Intelligence</option>
+<option value="general">General</option>
+</select>
+
+<label>Year:</label>
+<select id="year">
+<option value="">-- Select --</option>
+<option value="1">First Year</option>
+<option value="2">Second Year</option>
+<option value="3">Third Year</option>
+<option value="4">Fourth Year</option>
+</select>
+
+<label>Term:</label>
+<select id="term">
+<option value="">-- Select --</option>
+<option value="1">Term 1</option>
+<option value="2">Term 2</option>
+</select>
+
+<br><br>
+
+<label>Available Subjects:</label>
+<select id="subjectList"></select>
+<button id="addBtn" class="btn">Add Subject</button>
+
+<ul id="chosenList"></ul>
+<button id="saveBtn" class="btn">Continue</button>
+</div>
+<script src="subject.js"></script>
+</body>
+</html>
